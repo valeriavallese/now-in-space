@@ -1,0 +1,29 @@
+body {
+    background: radial-gradient(circle at center, #0d1b2a, #000000);
+    color: white;
+  }
+  
+  .navbar-brand{
+    color: white;
+  }
+  .card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(102, 252, 241, 0.5);
+  }
+  
+  
+  .card-img-top {
+    height: 250px;
+    object-fit: contain; /* Contenuto intero, senza taglio */
+    background-color: #0b1765; /* sfondo scuro se l’immagine ha trasparenze */
+    border-bottom: 2px solid #66fcf1;
+    padding: 0.5rem; /* piccola distanza intorno */
+    border-radius: 4px 4px 0 0; /* angoli arrotondati sopra */
+  }
+  
+  
